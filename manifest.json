@@ -1,0 +1,18 @@
+{
+ "name": "chill build",
+ "short_name": "chill build",
+ "lang": "ja",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#cfe0dc",
+ "theme_color": "#cfe0dc",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
